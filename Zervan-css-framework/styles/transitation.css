@@ -1,0 +1,193 @@
+/* =========================
+   Transition Property
+   ========================= */
+
+.tran-none {
+    transition: none;
+}
+
+.tran-all {
+    transition-property: all;
+}
+
+.tran-colors {
+    transition-property:
+        color,
+        background-color,
+        border-color;
+}
+
+.tran-opacity {
+    transition-property: opacity;
+}
+
+.tran-shadow {
+    transition-property: box-shadow;
+}
+
+.tran-transform {
+    transition-property: transform;
+}
+
+.tran-size {
+    transition-property:
+        width,
+        height,
+        min-width,
+        max-width,
+        min-height,
+        max-height;
+}
+
+/* =========================
+   Duration
+   ========================= */
+
+.dur-75   { transition-duration: 75ms; }
+.dur-100  { transition-duration: 100ms; }
+.dur-150  { transition-duration: 150ms; }
+.dur-200  { transition-duration: 200ms; }
+.dur-300  { transition-duration: 300ms; }
+.dur-500  { transition-duration: 500ms; }
+.dur-700  { transition-duration: 700ms; }
+.dur-1000 { transition-duration: 1000ms; }
+
+/* =========================
+   Delay
+   ========================= */
+
+.delay-75   { transition-delay: 75ms; }
+.delay-100  { transition-delay: 100ms; }
+.delay-150  { transition-delay: 150ms; }
+.delay-200  { transition-delay: 200ms; }
+.delay-300  { transition-delay: 300ms; }
+.delay-500  { transition-delay: 500ms; }
+.delay-700  { transition-delay: 700ms; }
+.delay-1000 { transition-delay: 1000ms; }
+
+/* =========================
+   Standard Ease
+   ========================= */
+
+.ease-linear {
+    transition-timing-function: linear;
+}
+
+.ease {
+    transition-timing-function: ease;
+}
+
+.ease-in {
+    transition-timing-function: ease-in;
+}
+
+.ease-out {
+    transition-timing-function: ease-out;
+}
+
+.ease-in-out {
+    transition-timing-function: ease-in-out;
+}
+
+/* =========================
+   Modern Ease
+   ========================= */
+
+.ease-smooth {
+    transition-timing-function:
+        cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ease-soft {
+    transition-timing-function:
+        cubic-bezier(0, 0, 0.2, 1);
+}
+
+.ease-swift {
+    transition-timing-function:
+        cubic-bezier(0.4, 0, 1, 1);
+}
+
+.ease-snappy {
+    transition-timing-function:
+        cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.ease-bounce {
+    transition-timing-function:
+        cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.ease-elastic {
+    transition-timing-function:
+        cubic-bezier(0.68, -0.6, 0.32, 1.6);
+}
+
+/* =========================
+   Ready Presets
+   ========================= */
+
+.tran-fast {
+    transition:
+        all 150ms ease;
+}
+
+.tran-normal {
+    transition:
+        all 250ms ease;
+}
+
+.tran-slow {
+    transition:
+        all 400ms ease;
+}
+
+.tran-smooth {
+    transition:
+        all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tran-bounce {
+    transition:
+        all 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* =========================
+   Hover Effects
+   ========================= */
+
+.hover-grow:hover {
+    transform: scale(1.05);
+}
+
+.hover-grow-lg:hover {
+    transform: scale(1.1);
+}
+
+.hover-shrink:hover {
+    transform: scale(.95);
+}
+
+.hover-up:hover {
+    transform: translateY(-4px);
+}
+
+.hover-down:hover {
+    transform: translateY(4px);
+}
+
+.hover-left:hover {
+    transform: translateX(-4px);
+}
+
+.hover-right:hover {
+    transform: translateX(4px);
+}
+
+.hover-rotate:hover {
+    transform: rotate(5deg);
+}
+
+.hover-rotate-lg:hover {
+    transform: rotate(12deg);
+}

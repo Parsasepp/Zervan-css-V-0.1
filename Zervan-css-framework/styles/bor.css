@@ -1,0 +1,634 @@
+:root {
+
+  /* =========================
+     Daric (Imperial Gold)
+     ========================= */
+
+  --daric-1: #FFF8E1;
+  --daric-2: #FFECB3;
+  --daric-3: #FFE082;
+  --daric-4: #D4AF37;
+  --daric-5: #B8941F;
+  --daric-6: #8C6D12;
+  --daric-7: #5C470A;
+
+  /* =========================
+     Shahin (Royal Purple)
+     ========================= */
+
+  --shahin-1: #F3E8FF;
+  --shahin-2: #E9D5FF;
+  --shahin-3: #D8B4FE;
+  --shahin-4: #7E57C2;
+  --shahin-5: #673AB7;
+  --shahin-6: #512DA8;
+  --shahin-7: #311B92;
+
+  /* =========================
+     Neelam (Sapphire Blue)
+     ========================= */
+
+  --neelam-1: #E3F2FD;
+  --neelam-2: #BBDEFB;
+  --neelam-3: #90CAF9;
+  --neelam-4: #1565C0;
+  --neelam-5: #0D47A1;
+  --neelam-6: #08306B;
+  --neelam-7: #041A3A;
+
+  /* =========================
+     Zamorrod (Emerald Green)
+     ========================= */
+
+  --zamorrod-1: #E8F5E9;
+  --zamorrod-2: #C8E6C9;
+  --zamorrod-3: #A5D6A7;
+  --zamorrod-4: #2E7D32;
+  --zamorrod-5: #1B5E20;
+  --zamorrod-6: #104117;
+  --zamorrod-7: #08250C;
+
+  /* =========================
+     Yaghut (Ruby Red)
+     ========================= */
+
+  --yaghut-1: #FFEBEE;
+  --yaghut-2: #FFCDD2;
+  --yaghut-3: #EF9A9A;
+  --yaghut-4: #C62828;
+  --yaghut-5: #B71C1C;
+  --yaghut-6: #8E1212;
+  --yaghut-7: #5A0909;
+
+  /* =========================
+     Gray
+     ========================= */
+
+  --gray-1: #F8F9FA;
+  --gray-2: #E9ECEF;
+  --gray-3: #DEE2E6;
+  --gray-4: #ADB5BD;
+  --gray-5: #6C757D;
+  --gray-6: #495057;
+  --gray-7: #212529;
+
+  /* =========================
+     Red
+     ========================= */
+
+  --red-1: #FEE2E2;
+  --red-2: #FECACA;
+  --red-3: #FCA5A5;
+  --red-4: #EF4444;
+  --red-5: #DC2626;
+  --red-6: #B91C1C;
+  --red-7: #7F1D1D;
+
+  /* =========================
+     Orange
+     ========================= */
+
+  --orange-1: #FFF7ED;
+  --orange-2: #FFEDD5;
+  --orange-3: #FED7AA;
+  --orange-4: #F97316;
+  --orange-5: #EA580C;
+  --orange-6: #C2410C;
+  --orange-7: #7C2D12;
+
+  /* =========================
+     Amber
+     ========================= */
+
+  --amber-1: #FFFBEB;
+  --amber-2: #FEF3C7;
+  --amber-3: #FDE68A;
+  --amber-4: #F59E0B;
+  --amber-5: #D97706;
+  --amber-6: #B45309;
+  --amber-7: #78350F;
+
+  /* =========================
+     Yellow
+     ========================= */
+
+  --yellow-1: #FEFCE8;
+  --yellow-2: #FEF9C3;
+  --yellow-3: #FEF08A;
+  --yellow-4: #EAB308;
+  --yellow-5: #CA8A04;
+  --yellow-6: #A16207;
+  --yellow-7: #713F12;
+
+  /* =========================
+     Lime
+     ========================= */
+
+  --lime-1: #F7FEE7;
+  --lime-2: #ECFCCB;
+  --lime-3: #D9F99D;
+  --lime-4: #84CC16;
+  --lime-5: #65A30D;
+  --lime-6: #4D7C0F;
+  --lime-7: #365314;
+
+  /* =========================
+     Green
+     ========================= */
+
+  --green-1: #DCFCE7;
+  --green-2: #BBF7D0;
+  --green-3: #86EFAC;
+  --green-4: #22C55E;
+  --green-5: #16A34A;
+  --green-6: #15803D;
+  --green-7: #14532D;
+
+  /* =========================
+     Teal
+     ========================= */
+
+  --teal-1: #CCFBF1;
+  --teal-2: #99F6E4;
+  --teal-3: #5EEAD4;
+  --teal-4: #14B8A6;
+  --teal-5: #0D9488;
+  --teal-6: #0F766E;
+  --teal-7: #134E4A;
+
+  /* =========================
+     Cyan
+     ========================= */
+
+  --cyan-1: #CFFAFE;
+  --cyan-2: #A5F3FC;
+  --cyan-3: #67E8F9;
+  --cyan-4: #06B6D4;
+  --cyan-5: #0891B2;
+  --cyan-6: #0E7490;
+  --cyan-7: #164E63;
+
+  /* =========================
+     Blue
+     ========================= */
+
+  --blue-1: #DBEAFE;
+  --blue-2: #BFDBFE;
+  --blue-3: #93C5FD;
+  --blue-4: #3B82F6;
+  --blue-5: #2563EB;
+  --blue-6: #1D4ED8;
+  --blue-7: #1E3A8A;
+
+  /* =========================
+     Indigo
+     ========================= */
+
+  --indigo-1: #E0E7FF;
+  --indigo-2: #C7D2FE;
+  --indigo-3: #A5B4FC;
+  --indigo-4: #6366F1;
+  --indigo-5: #4F46E5;
+  --indigo-6: #4338CA;
+  --indigo-7: #312E81;
+
+  /* =========================
+     Pink
+     ========================= */
+
+  --pink-1: #FCE7F3;
+  --pink-2: #FBCFE8;
+  --pink-3: #F9A8D4;
+  --pink-4: #EC4899;
+  --pink-5: #DB2777;
+  --pink-6: #BE185D;
+  --pink-7: #831843;
+
+}
+
+
+
+
+
+/* =========================
+   Border Width
+   ========================= */
+
+.bor-0 {
+    border-width: 0;
+}
+
+.bor-1 {
+    border-width: 1px;
+    border-style: solid;
+}
+
+.bor-2 {
+    border-width: 2px;
+    border-style: solid;
+}
+
+.bor-3 {
+    border-width: 3px;
+    border-style: solid;
+}
+
+.bor-4 {
+    border-width: 4px;
+    border-style: solid;
+}
+
+.bor-6 {
+    border-width: 6px;
+    border-style: solid;
+}
+
+.bor-8 {
+    border-width: 8px;
+    border-style: solid;
+}
+
+/* =========================
+   Border Top
+   ========================= */
+
+.bor-t-0 {
+    border-top-width: 0;
+}
+
+.bor-t-1 {
+    border-top-width: 1px;
+    border-top-style: solid;
+}
+
+.bor-t-2 {
+    border-top-width: 2px;
+    border-top-style: solid;
+}
+
+.bor-t-3 {
+    border-top-width: 3px;
+    border-top-style: solid;
+}
+
+.bor-t-4 {
+    border-top-width: 4px;
+    border-top-style: solid;
+}
+
+.bor-t-6 {
+    border-top-width: 6px;
+    border-top-style: solid;
+}
+
+.bor-t-8 {
+    border-top-width: 8px;
+    border-top-style: solid;
+}
+
+/* =========================
+   Border Right
+   ========================= */
+
+.bor-r-0 {
+    border-right-width: 0;
+}
+
+.bor-r-1 {
+    border-right-width: 1px;
+    border-right-style: solid;
+}
+
+.bor-r-2 {
+    border-right-width: 2px;
+    border-right-style: solid;
+}
+
+.bor-r-3 {
+    border-right-width: 3px;
+    border-right-style: solid;
+}
+
+.bor-r-4 {
+    border-right-width: 4px;
+    border-right-style: solid;
+}
+
+.bor-r-6 {
+    border-right-width: 6px;
+    border-right-style: solid;
+}
+
+.bor-r-8 {
+    border-right-width: 8px;
+    border-right-style: solid;
+}
+
+/* =========================
+   Border Bottom
+   ========================= */
+
+.bor-b-0 {
+    border-bottom-width: 0;
+}
+
+.bor-b-1 {
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+}
+
+.bor-b-2 {
+    border-bottom-width: 2px;
+    border-bottom-style: solid;
+}
+
+.bor-b-3 {
+    border-bottom-width: 3px;
+    border-bottom-style: solid;
+}
+
+.bor-b-4 {
+    border-bottom-width: 4px;
+    border-bottom-style: solid;
+}
+
+.bor-b-6 {
+    border-bottom-width: 6px;
+    border-bottom-style: solid;
+}
+
+.bor-b-8 {
+    border-bottom-width: 8px;
+    border-bottom-style: solid;
+}
+
+/* =========================
+   Border Left
+   ========================= */
+
+.bor-l-0 {
+    border-left-width: 0;
+}
+
+.bor-l-1 {
+    border-left-width: 1px;
+    border-left-style: solid;
+}
+
+.bor-l-2 {
+    border-left-width: 2px;
+    border-left-style: solid;
+}
+
+.bor-l-3 {
+    border-left-width: 3px;
+    border-left-style: solid;
+}
+
+.bor-l-4 {
+    border-left-width: 4px;
+    border-left-style: solid;
+}
+
+.bor-l-6 {
+    border-left-width: 6px;
+    border-left-style: solid;
+}
+
+.bor-l-8 {
+    border-left-width: 8px;
+    border-left-style: solid;
+}
+
+/* =========================
+   Border Style
+   ========================= */
+
+.bor-solid {
+    border-style: solid;
+}
+
+.bor-dashed {
+    border-style: dashed;
+}
+
+.bor-dotted {
+    border-style: dotted;
+}
+
+.bor-double {
+    border-style: double;
+}
+
+.bor-none {
+    border-style: none;
+}
+
+
+
+
+
+
+/* =========================
+   Daric
+   ========================= */
+
+.bor-daric-1 { border-color: var(--daric-1); }
+.bor-daric-2 { border-color: var(--daric-2); }
+.bor-daric-3 { border-color: var(--daric-3); }
+.bor-daric-4 { border-color: var(--daric-4); }
+.bor-daric-5 { border-color: var(--daric-5); }
+.bor-daric-6 { border-color: var(--daric-6); }
+.bor-daric-7 { border-color: var(--daric-7); }
+
+/* =========================
+   Shahin
+   ========================= */
+
+.bor-shahin-1 { border-color: var(--shahin-1); }
+.bor-shahin-2 { border-color: var(--shahin-2); }
+.bor-shahin-3 { border-color: var(--shahin-3); }
+.bor-shahin-4 { border-color: var(--shahin-4); }
+.bor-shahin-5 { border-color: var(--shahin-5); }
+.bor-shahin-6 { border-color: var(--shahin-6); }
+.bor-shahin-7 { border-color: var(--shahin-7); }
+
+/* =========================
+   Neelam
+   ========================= */
+
+.bor-neelam-1 { border-color: var(--neelam-1); }
+.bor-neelam-2 { border-color: var(--neelam-2); }
+.bor-neelam-3 { border-color: var(--neelam-3); }
+.bor-neelam-4 { border-color: var(--neelam-4); }
+.bor-neelam-5 { border-color: var(--neelam-5); }
+.bor-neelam-6 { border-color: var(--neelam-6); }
+.bor-neelam-7 { border-color: var(--neelam-7); }
+
+/* =========================
+   Zamorrod
+   ========================= */
+
+.bor-zamorrod-1 { border-color: var(--zamorrod-1); }
+.bor-zamorrod-2 { border-color: var(--zamorrod-2); }
+.bor-zamorrod-3 { border-color: var(--zamorrod-3); }
+.bor-zamorrod-4 { border-color: var(--zamorrod-4); }
+.bor-zamorrod-5 { border-color: var(--zamorrod-5); }
+.bor-zamorrod-6 { border-color: var(--zamorrod-6); }
+.bor-zamorrod-7 { border-color: var(--zamorrod-7); }
+
+/* =========================
+   Yaghut
+   ========================= */
+
+.bor-yaghut-1 { border-color: var(--yaghut-1); }
+.bor-yaghut-2 { border-color: var(--yaghut-2); }
+.bor-yaghut-3 { border-color: var(--yaghut-3); }
+.bor-yaghut-4 { border-color: var(--yaghut-4); }
+.bor-yaghut-5 { border-color: var(--yaghut-5); }
+.bor-yaghut-6 { border-color: var(--yaghut-6); }
+.bor-yaghut-7 { border-color: var(--yaghut-7); }
+
+/* =========================
+   Gray
+   ========================= */
+
+.bor-gray-1 { border-color: var(--gray-1); }
+.bor-gray-2 { border-color: var(--gray-2); }
+.bor-gray-3 { border-color: var(--gray-3); }
+.bor-gray-4 { border-color: var(--gray-4); }
+.bor-gray-5 { border-color: var(--gray-5); }
+.bor-gray-6 { border-color: var(--gray-6); }
+.bor-gray-7 { border-color: var(--gray-7); }
+
+/* =========================
+   Red
+   ========================= */
+
+.bor-red-1 { border-color: var(--red-1); }
+.bor-red-2 { border-color: var(--red-2); }
+.bor-red-3 { border-color: var(--red-3); }
+.bor-red-4 { border-color: var(--red-4); }
+.bor-red-5 { border-color: var(--red-5); }
+.bor-red-6 { border-color: var(--red-6); }
+.bor-red-7 { border-color: var(--red-7); }
+
+/* =========================
+   Orange
+   ========================= */
+
+.bor-orange-1 { border-color: var(--orange-1); }
+.bor-orange-2 { border-color: var(--orange-2); }
+.bor-orange-3 { border-color: var(--orange-3); }
+.bor-orange-4 { border-color: var(--orange-4); }
+.bor-orange-5 { border-color: var(--orange-5); }
+.bor-orange-6 { border-color: var(--orange-6); }
+.bor-orange-7 { border-color: var(--orange-7); }
+
+/* =========================
+   Amber
+   ========================= */
+
+.bor-amber-1 { border-color: var(--amber-1); }
+.bor-amber-2 { border-color: var(--amber-2); }
+.bor-amber-3 { border-color: var(--amber-3); }
+.bor-amber-4 { border-color: var(--amber-4); }
+.bor-amber-5 { border-color: var(--amber-5); }
+.bor-amber-6 { border-color: var(--amber-6); }
+.bor-amber-7 { border-color: var(--amber-7); }
+
+/* =========================
+   Yellow
+   ========================= */
+
+.bor-yellow-1 { border-color: var(--yellow-1); }
+.bor-yellow-2 { border-color: var(--yellow-2); }
+.bor-yellow-3 { border-color: var(--yellow-3); }
+.bor-yellow-4 { border-color: var(--yellow-4); }
+.bor-yellow-5 { border-color: var(--yellow-5); }
+.bor-yellow-6 { border-color: var(--yellow-6); }
+.bor-yellow-7 { border-color: var(--yellow-7); }
+
+/* =========================
+   Lime
+   ========================= */
+
+.bor-lime-1 { border-color: var(--lime-1); }
+.bor-lime-2 { border-color: var(--lime-2); }
+.bor-lime-3 { border-color: var(--lime-3); }
+.bor-lime-4 { border-color: var(--lime-4); }
+.bor-lime-5 { border-color: var(--lime-5); }
+.bor-lime-6 { border-color: var(--lime-6); }
+.bor-lime-7 { border-color: var(--lime-7); }
+
+/* =========================
+   Green
+   ========================= */
+
+.bor-green-1 { border-color: var(--green-1); }
+.bor-green-2 { border-color: var(--green-2); }
+.bor-green-3 { border-color: var(--green-3); }
+.bor-green-4 { border-color: var(--green-4); }
+.bor-green-5 { border-color: var(--green-5); }
+.bor-green-6 { border-color: var(--green-6); }
+.bor-green-7 { border-color: var(--green-7); }
+
+/* =========================
+   Teal
+   ========================= */
+
+.bor-teal-1 { border-color: var(--teal-1); }
+.bor-teal-2 { border-color: var(--teal-2); }
+.bor-teal-3 { border-color: var(--teal-3); }
+.bor-teal-4 { border-color: var(--teal-4); }
+.bor-teal-5 { border-color: var(--teal-5); }
+.bor-teal-6 { border-color: var(--teal-6); }
+.bor-teal-7 { border-color: var(--teal-7); }
+
+/* =========================
+   Cyan
+   ========================= */
+
+.bor-cyan-1 { border-color: var(--cyan-1); }
+.bor-cyan-2 { border-color: var(--cyan-2); }
+.bor-cyan-3 { border-color: var(--cyan-3); }
+.bor-cyan-4 { border-color: var(--cyan-4); }
+.bor-cyan-5 { border-color: var(--cyan-5); }
+.bor-cyan-6 { border-color: var(--cyan-6); }
+.bor-cyan-7 { border-color: var(--cyan-7); }
+
+/* =========================
+   Blue
+   ========================= */
+
+.bor-blue-1 { border-color: var(--blue-1); }
+.bor-blue-2 { border-color: var(--blue-2); }
+.bor-blue-3 { border-color: var(--blue-3); }
+.bor-blue-4 { border-color: var(--blue-4); }
+.bor-blue-5 { border-color: var(--blue-5); }
+.bor-blue-6 { border-color: var(--blue-6); }
+.bor-blue-7 { border-color: var(--blue-7); }
+
+/* =========================
+   Indigo
+   ========================= */
+
+.bor-indigo-1 { border-color: var(--indigo-1); }
+.bor-indigo-2 { border-color: var(--indigo-2); }
+.bor-indigo-3 { border-color: var(--indigo-3); }
+.bor-indigo-4 { border-color: var(--indigo-4); }
+.bor-indigo-5 { border-color: var(--indigo-5); }
+.bor-indigo-6 { border-color: var(--indigo-6); }
+.bor-indigo-7 { border-color: var(--indigo-7); }
+
+/* =========================
+   Pink
+   ========================= */
+
+.bor-pink-1 { border-color: var(--pink-1); }
+.bor-pink-2 { border-color: var(--pink-2); }
+.bor-pink-3 { border-color: var(--pink-3); }
+.bor-pink-4 { border-color: var(--pink-4); }
+.bor-pink-5 { border-color: var(--pink-5); }
+.bor-pink-6 { border-color: var(--pink-6); }
+.bor-pink-7 { border-color: var(--pink-7); }

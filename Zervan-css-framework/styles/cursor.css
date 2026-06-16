@@ -1,0 +1,75 @@
+/* =========================
+   Cursor
+   ========================= */
+
+.cur-auto {
+    cursor: auto;
+}
+
+.cur-default {
+    cursor: default;
+}
+
+.cur-pointer {
+    cursor: pointer;
+}
+
+.cur-text {
+    cursor: text;
+}
+
+.cur-wait {
+    cursor: wait;
+}
+
+.cur-help {
+    cursor: help;
+}
+
+.cur-move {
+    cursor: move;
+}
+
+.cur-not-allowed {
+    cursor: not-allowed;
+}
+
+.cur-grab {
+    cursor: grab;
+}
+
+.cur-grabbing {
+    cursor: grabbing;
+}
+
+.cur-crosshair {
+    cursor: crosshair;
+}
+
+.cur-progress {
+    cursor: progress;
+}
+
+.cur-cell {
+    cursor: cell;
+}
+
+.cur-alias {
+    cursor: alias;
+}
+
+.cur-copy {
+    cursor: copy;
+}
+
+.cur-zoom-in {
+    cursor: zoom-in;
+}
+
+.cur-zoom-out {
+    cursor: zoom-out;
+}
+
+.cur-none {
+    cursor: none;
+}

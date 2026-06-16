@@ -1,0 +1,301 @@
+/* =========================
+   Border Radius
+   ========================= */
+
+.rad-0 {
+    border-radius: 0;
+}
+
+.rad-1 {
+    border-radius: 4px;
+}
+
+.rad-2 {
+    border-radius: 8px;
+}
+
+.rad-3 {
+    border-radius: 12px;
+}
+
+.rad-4 {
+    border-radius: 16px;
+}
+
+.rad-5 {
+    border-radius: 20px;
+}
+
+.rad-6 {
+    border-radius: 24px;
+}
+
+.rad-full {
+    border-radius: 9999px;
+}
+
+
+.bor-t-0 { border-top-width: 0; }
+.bor-t-1 { border-top-width: 1px; }
+.bor-t-2 { border-top-width: 2px; }
+.bor-t-3 { border-top-width: 3px; }
+.bor-t-4 { border-top-width: 4px; }
+
+.bor-r-0 { border-right-width: 0; }
+.bor-r-1 { border-right-width: 1px; }
+.bor-r-2 { border-right-width: 2px; }
+.bor-r-3 { border-right-width: 3px; }
+.bor-r-4 { border-right-width: 4px; }
+
+.bor-b-0 { border-bottom-width: 0; }
+.bor-b-1 { border-bottom-width: 1px; }
+.bor-b-2 { border-bottom-width: 2px; }
+.bor-b-3 { border-bottom-width: 3px; }
+.bor-b-4 { border-bottom-width: 4px; }
+
+.bor-l-0 { border-left-width: 0; }
+.bor-l-1 { border-left-width: 1px; }
+.bor-l-2 { border-left-width: 2px; }
+.bor-l-3 { border-left-width: 3px; }
+.bor-l-4 { border-left-width: 4px; }
+
+
+
+.bor-sty-solid {
+    border-style: solid;
+}
+
+.bor-sty-dashed {
+    border-style: dashed;
+}
+
+.bor-sty-dotted {
+    border-style: dotted;
+}
+
+.bor-sty-double {
+    border-style: double;
+}
+
+.bor-sty-none {
+    border-style: none;
+}
+
+
+
+
+/* =========================
+   Radius Top
+   ========================= */
+
+.rad-t-0 {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+.rad-t-1 {
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+.rad-t-2 {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.rad-t-3 {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.rad-t-4 {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.rad-t-5 {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.rad-t-6 {
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+}
+
+
+
+
+/* =========================
+   Radius Right
+   ========================= */
+
+.rad-r-0 {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.rad-r-1 {
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.rad-r-2 {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.rad-r-3 {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.rad-r-4 {
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+.rad-r-5 {
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.rad-r-6 {
+    border-top-right-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+
+
+
+/* =========================
+   Radius Bottom
+   ========================= */
+
+.rad-b-0 {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.rad-b-1 {
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.rad-b-2 {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.rad-b-3 {
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.rad-b-4 {
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+.rad-b-5 {
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.rad-b-6 {
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+
+
+
+
+/* =========================
+   Radius Left
+   ========================= */
+
+.rad-l-0 {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.rad-l-1 {
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.rad-l-2 {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.rad-l-3 {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.rad-l-4 {
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+}
+
+.rad-l-5 {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.rad-l-6 {
+    border-top-left-radius: 24px;
+    border-bottom-left-radius: 24px;
+}
+
+
+
+
+
+/* =========================
+   Radius Top Left
+   ========================= */
+
+.rad-tl-0 { border-top-left-radius: 0; }
+.rad-tl-1 { border-top-left-radius: 4px; }
+.rad-tl-2 { border-top-left-radius: 8px; }
+.rad-tl-3 { border-top-left-radius: 12px; }
+.rad-tl-4 { border-top-left-radius: 16px; }
+.rad-tl-5 { border-top-left-radius: 20px; }
+.rad-tl-6 { border-top-left-radius: 24px; }
+
+/* =========================
+   Radius Top Right
+   ========================= */
+
+.rad-tr-0 { border-top-right-radius: 0; }
+.rad-tr-1 { border-top-right-radius: 4px; }
+.rad-tr-2 { border-top-right-radius: 8px; }
+.rad-tr-3 { border-top-right-radius: 12px; }
+.rad-tr-4 { border-top-right-radius: 16px; }
+.rad-tr-5 { border-top-right-radius: 20px; }
+.rad-tr-6 { border-top-right-radius: 24px; }
+
+/* =========================
+   Radius Bottom Left
+   ========================= */
+
+.rad-bl-0 { border-bottom-left-radius: 0; }
+.rad-bl-1 { border-bottom-left-radius: 4px; }
+.rad-bl-2 { border-bottom-left-radius: 8px; }
+.rad-bl-3 { border-bottom-left-radius: 12px; }
+.rad-bl-4 { border-bottom-left-radius: 16px; }
+.rad-bl-5 { border-bottom-left-radius: 20px; }
+.rad-bl-6 { border-bottom-left-radius: 24px; }
+
+/* =========================
+   Radius Bottom Right
+   ========================= */
+
+.rad-br-0 { border-bottom-right-radius: 0; }
+.rad-br-1 { border-bottom-right-radius: 4px; }
+.rad-br-2 { border-bottom-right-radius: 8px; }
+.rad-br-3 { border-bottom-right-radius: 12px; }
+.rad-br-4 { border-bottom-right-radius: 16px; }
+.rad-br-5 { border-bottom-right-radius: 20px; }
+.rad-br-6 { border-bottom-right-radius: 24px; }

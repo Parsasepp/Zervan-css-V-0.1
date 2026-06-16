@@ -1,0 +1,423 @@
+.bg-transparent {
+    background-color: transparent;
+}
+
+.bg-current {
+    background-color: currentColor;
+}
+
+
+:root {
+
+  /* =========================
+     Daric (Imperial Gold)
+     ========================= */
+
+  --daric-1: #FFF8E1;
+  --daric-2: #FFECB3;
+  --daric-3: #FFE082;
+  --daric-4: #D4AF37;
+  --daric-5: #B8941F;
+  --daric-6: #8C6D12;
+  --daric-7: #5C470A;
+
+  /* =========================
+     Shahin (Royal Purple)
+     ========================= */
+
+  --shahin-1: #F3E8FF;
+  --shahin-2: #E9D5FF;
+  --shahin-3: #D8B4FE;
+  --shahin-4: #7E57C2;
+  --shahin-5: #673AB7;
+  --shahin-6: #512DA8;
+  --shahin-7: #311B92;
+
+  /* =========================
+     Neelam (Sapphire Blue)
+     ========================= */
+
+  --neelam-1: #E3F2FD;
+  --neelam-2: #BBDEFB;
+  --neelam-3: #90CAF9;
+  --neelam-4: #1565C0;
+  --neelam-5: #0D47A1;
+  --neelam-6: #08306B;
+  --neelam-7: #041A3A;
+
+  /* =========================
+     Zamorrod (Emerald Green)
+     ========================= */
+
+  --zamorrod-1: #E8F5E9;
+  --zamorrod-2: #C8E6C9;
+  --zamorrod-3: #A5D6A7;
+  --zamorrod-4: #2E7D32;
+  --zamorrod-5: #1B5E20;
+  --zamorrod-6: #104117;
+  --zamorrod-7: #08250C;
+
+  /* =========================
+     Yaghut (Ruby Red)
+     ========================= */
+
+  --yaghut-1: #FFEBEE;
+  --yaghut-2: #FFCDD2;
+  --yaghut-3: #EF9A9A;
+  --yaghut-4: #C62828;
+  --yaghut-5: #B71C1C;
+  --yaghut-6: #8E1212;
+  --yaghut-7: #5A0909;
+
+  /* =========================
+     Gray
+     ========================= */
+
+  --gray-1: #F8F9FA;
+  --gray-2: #E9ECEF;
+  --gray-3: #DEE2E6;
+  --gray-4: #ADB5BD;
+  --gray-5: #6C757D;
+  --gray-6: #495057;
+  --gray-7: #212529;
+
+  /* =========================
+     Red
+     ========================= */
+
+  --red-1: #FEE2E2;
+  --red-2: #FECACA;
+  --red-3: #FCA5A5;
+  --red-4: #EF4444;
+  --red-5: #DC2626;
+  --red-6: #B91C1C;
+  --red-7: #7F1D1D;
+
+  /* =========================
+     Orange
+     ========================= */
+
+  --orange-1: #FFF7ED;
+  --orange-2: #FFEDD5;
+  --orange-3: #FED7AA;
+  --orange-4: #F97316;
+  --orange-5: #EA580C;
+  --orange-6: #C2410C;
+  --orange-7: #7C2D12;
+
+  /* =========================
+     Amber
+     ========================= */
+
+  --amber-1: #FFFBEB;
+  --amber-2: #FEF3C7;
+  --amber-3: #FDE68A;
+  --amber-4: #F59E0B;
+  --amber-5: #D97706;
+  --amber-6: #B45309;
+  --amber-7: #78350F;
+
+  /* =========================
+     Yellow
+     ========================= */
+
+  --yellow-1: #FEFCE8;
+  --yellow-2: #FEF9C3;
+  --yellow-3: #FEF08A;
+  --yellow-4: #EAB308;
+  --yellow-5: #CA8A04;
+  --yellow-6: #A16207;
+  --yellow-7: #713F12;
+
+  /* =========================
+     Lime
+     ========================= */
+
+  --lime-1: #F7FEE7;
+  --lime-2: #ECFCCB;
+  --lime-3: #D9F99D;
+  --lime-4: #84CC16;
+  --lime-5: #65A30D;
+  --lime-6: #4D7C0F;
+  --lime-7: #365314;
+
+  /* =========================
+     Green
+     ========================= */
+
+  --green-1: #DCFCE7;
+  --green-2: #BBF7D0;
+  --green-3: #86EFAC;
+  --green-4: #22C55E;
+  --green-5: #16A34A;
+  --green-6: #15803D;
+  --green-7: #14532D;
+
+  /* =========================
+     Teal
+     ========================= */
+
+  --teal-1: #CCFBF1;
+  --teal-2: #99F6E4;
+  --teal-3: #5EEAD4;
+  --teal-4: #14B8A6;
+  --teal-5: #0D9488;
+  --teal-6: #0F766E;
+  --teal-7: #134E4A;
+
+  /* =========================
+     Cyan
+     ========================= */
+
+  --cyan-1: #CFFAFE;
+  --cyan-2: #A5F3FC;
+  --cyan-3: #67E8F9;
+  --cyan-4: #06B6D4;
+  --cyan-5: #0891B2;
+  --cyan-6: #0E7490;
+  --cyan-7: #164E63;
+
+  /* =========================
+     Blue
+     ========================= */
+
+  --blue-1: #DBEAFE;
+  --blue-2: #BFDBFE;
+  --blue-3: #93C5FD;
+  --blue-4: #3B82F6;
+  --blue-5: #2563EB;
+  --blue-6: #1D4ED8;
+  --blue-7: #1E3A8A;
+
+  /* =========================
+     Indigo
+     ========================= */
+
+  --indigo-1: #E0E7FF;
+  --indigo-2: #C7D2FE;
+  --indigo-3: #A5B4FC;
+  --indigo-4: #6366F1;
+  --indigo-5: #4F46E5;
+  --indigo-6: #4338CA;
+  --indigo-7: #312E81;
+
+  /* =========================
+     Pink
+     ========================= */
+
+  --pink-1: #FCE7F3;
+  --pink-2: #FBCFE8;
+  --pink-3: #F9A8D4;
+  --pink-4: #EC4899;
+  --pink-5: #DB2777;
+  --pink-6: #BE185D;
+  --pink-7: #831843;
+
+}
+
+
+/* =========================
+   Daric
+   ========================= */
+
+.bg-daric-1 { background-color: var(--daric-1); }
+.bg-daric-2 { background-color: var(--daric-2); }
+.bg-daric-3 { background-color: var(--daric-3); }
+.bg-daric-4 { background-color: var(--daric-4); }
+.bg-daric-5 { background-color: var(--daric-5); }
+.bg-daric-6 { background-color: var(--daric-6); }
+.bg-daric-7 { background-color: var(--daric-7); }
+
+/* =========================
+   Shahin
+   ========================= */
+
+.bg-shahin-1 { background-color: var(--shahin-1); }
+.bg-shahin-2 { background-color: var(--shahin-2); }
+.bg-shahin-3 { background-color: var(--shahin-3); }
+.bg-shahin-4 { background-color: var(--shahin-4); }
+.bg-shahin-5 { background-color: var(--shahin-5); }
+.bg-shahin-6 { background-color: var(--shahin-6); }
+.bg-shahin-7 { background-color: var(--shahin-7); }
+
+/* =========================
+   Neelam
+   ========================= */
+
+.bg-neelam-1 { background-color: var(--neelam-1); }
+.bg-neelam-2 { background-color: var(--neelam-2); }
+.bg-neelam-3 { background-color: var(--neelam-3); }
+.bg-neelam-4 { background-color: var(--neelam-4); }
+.bg-neelam-5 { background-color: var(--neelam-5); }
+.bg-neelam-6 { background-color: var(--neelam-6); }
+.bg-neelam-7 { background-color: var(--neelam-7); }
+
+/* =========================
+   Zamorrod
+   ========================= */
+
+.bg-zamorrod-1 { background-color: var(--zamorrod-1); }
+.bg-zamorrod-2 { background-color: var(--zamorrod-2); }
+.bg-zamorrod-3 { background-color: var(--zamorrod-3); }
+.bg-zamorrod-4 { background-color: var(--zamorrod-4); }
+.bg-zamorrod-5 { background-color: var(--zamorrod-5); }
+.bg-zamorrod-6 { background-color: var(--zamorrod-6); }
+.bg-zamorrod-7 { background-color: var(--zamorrod-7); }
+
+/* =========================
+   Yaghut
+   ========================= */
+
+.bg-yaghut-1 { background-color: var(--yaghut-1); }
+.bg-yaghut-2 { background-color: var(--yaghut-2); }
+.bg-yaghut-3 { background-color: var(--yaghut-3); }
+.bg-yaghut-4 { background-color: var(--yaghut-4); }
+.bg-yaghut-5 { background-color: var(--yaghut-5); }
+.bg-yaghut-6 { background-color: var(--yaghut-6); }
+.bg-yaghut-7 { background-color: var(--yaghut-7); }
+
+/* =========================
+   Gray
+   ========================= */
+
+.bg-gray-1 { background-color: var(--gray-1); }
+.bg-gray-2 { background-color: var(--gray-2); }
+.bg-gray-3 { background-color: var(--gray-3); }
+.bg-gray-4 { background-color: var(--gray-4); }
+.bg-gray-5 { background-color: var(--gray-5); }
+.bg-gray-6 { background-color: var(--gray-6); }
+.bg-gray-7 { background-color: var(--gray-7); }
+
+/* =========================
+   Red
+   ========================= */
+
+.bg-red-1 { background-color: var(--red-1); }
+.bg-red-2 { background-color: var(--red-2); }
+.bg-red-3 { background-color: var(--red-3); }
+.bg-red-4 { background-color: var(--red-4); }
+.bg-red-5 { background-color: var(--red-5); }
+.bg-red-6 { background-color: var(--red-6); }
+.bg-red-7 { background-color: var(--red-7); }
+
+
+
+/* =========================
+   Orange
+   ========================= */
+
+.bg-orange-1 { background-color: var(--orange-1); }
+.bg-orange-2 { background-color: var(--orange-2); }
+.bg-orange-3 { background-color: var(--orange-3); }
+.bg-orange-4 { background-color: var(--orange-4); }
+.bg-orange-5 { background-color: var(--orange-5); }
+.bg-orange-6 { background-color: var(--orange-6); }
+.bg-orange-7 { background-color: var(--orange-7); }
+
+/* =========================
+   Amber
+   ========================= */
+
+.bg-amber-1 { background-color: var(--amber-1); }
+.bg-amber-2 { background-color: var(--amber-2); }
+.bg-amber-3 { background-color: var(--amber-3); }
+.bg-amber-4 { background-color: var(--amber-4); }
+.bg-amber-5 { background-color: var(--amber-5); }
+.bg-amber-6 { background-color: var(--amber-6); }
+.bg-amber-7 { background-color: var(--amber-7); }
+
+/* =========================
+   Yellow
+   ========================= */
+
+.bg-yellow-1 { background-color: var(--yellow-1); }
+.bg-yellow-2 { background-color: var(--yellow-2); }
+.bg-yellow-3 { background-color: var(--yellow-3); }
+.bg-yellow-4 { background-color: var(--yellow-4); }
+.bg-yellow-5 { background-color: var(--yellow-5); }
+.bg-yellow-6 { background-color: var(--yellow-6); }
+.bg-yellow-7 { background-color: var(--yellow-7); }
+
+/* =========================
+   Lime
+   ========================= */
+
+.bg-lime-1 { background-color: var(--lime-1); }
+.bg-lime-2 { background-color: var(--lime-2); }
+.bg-lime-3 { background-color: var(--lime-3); }
+.bg-lime-4 { background-color: var(--lime-4); }
+.bg-lime-5 { background-color: var(--lime-5); }
+.bg-lime-6 { background-color: var(--lime-6); }
+.bg-lime-7 { background-color: var(--lime-7); }
+
+/* =========================
+   Green
+   ========================= */
+
+.bg-green-1 { background-color: var(--green-1); }
+.bg-green-2 { background-color: var(--green-2); }
+.bg-green-3 { background-color: var(--green-3); }
+.bg-green-4 { background-color: var(--green-4); }
+.bg-green-5 { background-color: var(--green-5); }
+.bg-green-6 { background-color: var(--green-6); }
+.bg-green-7 { background-color: var(--green-7); }
+
+/* =========================
+   Teal
+   ========================= */
+
+.bg-teal-1 { background-color: var(--teal-1); }
+.bg-teal-2 { background-color: var(--teal-2); }
+.bg-teal-3 { background-color: var(--teal-3); }
+.bg-teal-4 { background-color: var(--teal-4); }
+.bg-teal-5 { background-color: var(--teal-5); }
+.bg-teal-6 { background-color: var(--teal-6); }
+.bg-teal-7 { background-color: var(--teal-7); }
+
+/* =========================
+   Cyan
+   ========================= */
+
+.bg-cyan-1 { background-color: var(--cyan-1); }
+.bg-cyan-2 { background-color: var(--cyan-2); }
+.bg-cyan-3 { background-color: var(--cyan-3); }
+.bg-cyan-4 { background-color: var(--cyan-4); }
+.bg-cyan-5 { background-color: var(--cyan-5); }
+.bg-cyan-6 { background-color: var(--cyan-6); }
+.bg-cyan-7 { background-color: var(--cyan-7); }
+
+/* =========================
+   Blue
+   ========================= */
+
+.bg-blue-1 { background-color: var(--blue-1); }
+.bg-blue-2 { background-color: var(--blue-2); }
+.bg-blue-3 { background-color: var(--blue-3); }
+.bg-blue-4 { background-color: var(--blue-4); }
+.bg-blue-5 { background-color: var(--blue-5); }
+.bg-blue-6 { background-color: var(--blue-6); }
+.bg-blue-7 { background-color: var(--blue-7); }
+
+/* =========================
+   Indigo
+   ========================= */
+
+.bg-indigo-1 { background-color: var(--indigo-1); }
+.bg-indigo-2 { background-color: var(--indigo-2); }
+.bg-indigo-3 { background-color: var(--indigo-3); }
+.bg-indigo-4 { background-color: var(--indigo-4); }
+.bg-indigo-5 { background-color: var(--indigo-5); }
+.bg-indigo-6 { background-color: var(--indigo-6); }
+.bg-indigo-7 { background-color: var(--indigo-7); }
+
+/* =========================
+   Pink
+   ========================= */
+
+.bg-pink-1 { background-color: var(--pink-1); }
+.bg-pink-2 { background-color: var(--pink-2); }
+.bg-pink-3 { background-color: var(--pink-3); }
+.bg-pink-4 { background-color: var(--pink-4); }
+.bg-pink-5 { background-color: var(--pink-5); }
+.bg-pink-6 { background-color: var(--pink-6); }
+.bg-pink-7 { background-color: var(--pink-7); }
